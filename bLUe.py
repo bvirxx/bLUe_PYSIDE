@@ -1739,7 +1739,7 @@ def menuHelp(name, window=bLUeTop.Gui.window):
         w = labelDlg(parent=window, title='About bLUe', wSize=QSize(520, 520))  # 500 + layout margins
         w.label.setStyleSheet("background-image: url(logo.png); color: white;")
         w.label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        w.label.setText(BLUE_VERSION + "\n" + attributions + "\n" + "http://bernard.virot.free.fr")
+        w.label.setText(BLUE_VERSION + "\n" + attributions + "\n" + "https://bernard-virot.pages-perso.free.fr/")
         w.show()
 
 
@@ -2081,7 +2081,7 @@ def setupGUI(window=bLUeTop.Gui.window):
     splash.showMessage("Loading .", color=Qt.GlobalColor.white, alignment=Qt.AlignmentFlag.AlignCenter)
     bLUeTop.Gui.app.processEvents()
     sleep(1)
-    splash.showMessage(BLUE_VERSION + "\n" + attributions + "\n" + "http://bernard.virot.free.fr", color=Qt.GlobalColor.white,
+    splash.showMessage(BLUE_VERSION + "\n" + attributions + "\n" + "https://bernard-virot.pages-perso.free.fr/", color=Qt.GlobalColor.white,
                        alignment=Qt.AlignmentFlag.AlignCenter)
     bLUeTop.Gui.app.processEvents()
     sleep(1)

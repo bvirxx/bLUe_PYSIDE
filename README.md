@@ -57,11 +57,11 @@ The whole grid can be warped to produce a particular look (orange-teal, moonligh
 
 Color transformations such as RGB curves, channel mixing, temperature,... can be easily integrated in the 3D LUT, in any
 order, by adding the corresponding adjustment layers to the stack and recording the whole stack as a single 3D LUT.
-An [example 3D LUT](http://bernard.virot.free.fr/sunrise.cube) can be found on the web site.
+An [example 3D LUT](https://bernard-virot.pages-perso.free.fr/sunrise.cube) can be found on the web site.
 
 ## WEB SITE
 
-See the [bLUe site](http://bernard.virot.free.fr/) for screenshots, tutorials and user manual.
+See the [bLUe site](https://bernard-virot.pages-perso.free.fr/) for screenshots, tutorials and user manual.
 
 ## FUNCTIONALITY
 
