@@ -1,6 +1,6 @@
 This File is part of bLUe software.
 
-Copyright (C) 2017-2018 Bernard Virot <bernard.virot@libertysurf.fr>
+Copyright (C) 2017-2018Bernard Virot
 
 ## DESCRIPTION
 
