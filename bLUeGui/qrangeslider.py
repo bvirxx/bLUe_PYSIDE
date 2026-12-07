@@ -1,7 +1,7 @@
 """
 This File is part of bLUe software.
 
-Copyright (C) 2017  Bernard Virot <bernard.virot@libertysurf.fr>
+Copyright (C) 2017-2026  Bernard Virot
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU Lesser General Public License as
