@@ -21,7 +21,7 @@ from bLUeGui.logginit import logger
 # -*- coding: utf-8 -*-
 # Copyright (c) 2011 Sebastian Wiesner <lunaryorn@gmail.com>
 # Modifications by Charl Botha <cpbotha@vxlabs.com>
-# Modifications by Bernard Virot <bernard Virot@libertysurf.fr>
+# Modifications by Bernard Virot
 # * customWidgets support (registerCustomWidget() causes segfault in
 #   pyside 1.1.2 on Ubuntu 12.04 x86_64)
 # * workingDirectory support in loadUi
